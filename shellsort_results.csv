@@ -1,0 +1,19 @@
+algoritmo,dataset,n,tempo_ms,comparacoes,movimentacoes
+Shellsort (Shell),ordered_1k,1000,0.000,8006,16012
+Shellsort (Knuth),ordered_1k,1000,0.000,5457,10914
+Shellsort (Ciura),ordered_1k,1000,1.000,6771,13542
+Shellsort (Shell),ordered_10k,10000,1.000,120005,240010
+Shellsort (Knuth),ordered_10k,10000,0.000,75243,150486
+Shellsort (Ciura),ordered_10k,10000,1.000,95663,191326
+Shellsort (Shell),reverse_1k,1000,0.000,11716,20712
+Shellsort (Knuth),reverse_1k,1000,0.000,8550,14834
+Shellsort (Ciura),reverse_1k,1000,0.000,9354,16632
+Shellsort (Shell),reverse_10k,10000,1.000,172578,302570
+Shellsort (Knuth),reverse_10k,10000,1.000,120190,204190
+Shellsort (Ciura),reverse_10k,10000,1.000,130970,231100
+Shellsort (Shell),random_1k,1000,0.000,15012,23543
+Shellsort (Knuth),random_1k,1000,0.000,13554,19459
+Shellsort (Ciura),random_1k,1000,0.000,12986,20237
+Shellsort (Shell),random_10k,10000,3.000,263317,388384
+Shellsort (Knuth),random_10k,10000,2.000,232951,312505
+Shellsort (Ciura),random_10k,10000,2.000,192457,292779

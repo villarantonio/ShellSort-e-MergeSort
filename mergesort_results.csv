@@ -1,0 +1,7 @@
+algoritmo,dataset,n,tempo_ms,comparacoes,movimentacoes
+Mergesort,ordered_1k,1000,0.000,5044,19952
+Mergesort,ordered_10k,10000,1.000,69008,267232
+Mergesort,reverse_1k,1000,0.000,4932,19952
+Mergesort,reverse_10k,10000,1.000,64608,267232
+Mergesort,random_1k,1000,0.000,8727,19952
+Mergesort,random_10k,10000,2.000,120365,267232
